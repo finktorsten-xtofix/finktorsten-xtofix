@@ -74,6 +74,8 @@ Die Reihenfolge folgt dem Pager der Website. Geografisch ergibt sie keinen Sinn.
 
 **Jetlag-Rechner.** Zeitverschiebung und Anpassungsplan für Fernreisen. [Zum Rechner](https://torsten-fink.de/tools/jetlag-rechner.html)
 
+**Reisekarte.** Alle Geschichten auf einer Karte, jeder Punkt sitzt am Standort des Titelbilds. [Zur Karte](https://torsten-fink.de/tools/reisekarte.html)
+
 <br>
 
 ## Nebenbei
