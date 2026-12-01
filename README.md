@@ -76,6 +76,8 @@ Die Reihenfolge folgt dem Pager der Website. Geografisch ergibt sie keinen Sinn.
 
 **Reisekarte.** Alle Geschichten auf einer Karte, jeder Punkt sitzt am Standort des Titelbilds. [Zur Karte](https://torsten-fink.de/tools/reisekarte.html)
 
+**Meine Karte.** Weltkarte zum Ausmalen, bereiste Länder antippen und als Bild speichern. [Zur Karte](https://torsten-fink.de/tools/meine-karte.html)
+
 <br>
 
 ## Nebenbei
