@@ -60,6 +60,14 @@ Die Reihenfolge folgt dem Pager der Website. Geografisch ergibt sie keinen Sinn.
 
 <br>
 
+## Notizen
+
+| Thema | |
+|---|---|
+| **Notizen: Bild des Monats und kurze Beobachtungen unterwegs** | [lesen](https://torsten-fink.de/notizen.html) · [RSS-Feed](https://torsten-fink.de/feed.xml) |
+
+<br>
+
 ## Werkstatt
 
 **Website.** HTML und CSS ohne Framework, etwas JavaScript für das Menü und die Rechner. Gehostet auf GitHub Pages mit eigener Domain.
