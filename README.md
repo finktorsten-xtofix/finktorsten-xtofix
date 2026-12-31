@@ -31,6 +31,7 @@ Die Reihenfolge folgt dem Pager der Website. Geografisch ergibt sie keinen Sinn.
 | Station | Land | |
 |---|---|---|
 | **Passau** | Deutschland | [lesen](https://torsten-fink.de/stories/passau.html) |
+| **München** | Deutschland | [lesen](https://torsten-fink.de/stories/muenchen.html) |
 | **Singapur** | Singapur | [lesen](https://torsten-fink.de/stories/singapur.html) |
 | **Tokio** | Japan | [lesen](https://torsten-fink.de/stories/tokio.html) |
 | **Kamakura** | Japan | [lesen](https://torsten-fink.de/stories/kamakura.html) |
